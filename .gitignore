@@ -1,0 +1,42 @@
+```
+# Dependencies
+node_modules/
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/**/*.pyc
+
+# Environment
+backend/.env
+backend/.env.local
+backend/.env.*
+
+# Build outputs
+backend/dist/
+backend/build/
+frontend/dist/
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+backend/*.log
+frontend/*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+.backend/mypy_cache/
+.backend/pytest_cache/
+.backend/.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+```
